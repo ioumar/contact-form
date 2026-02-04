@@ -1,0 +1,149 @@
+@font-face {
+  font-family: "poppins";
+  src: url(./assets/fonts/poppins/Poppins-Regular.ttf);
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --color-white: hsl(0, 0%, 100%);
+  --color-black: hsl(0, 0%, 0%);
+  --color-background: hsl(190, 23%, 66%);
+  --radius: 5px;
+  --font-main: "poppins", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  font-size: 0.8rem;
+  background-color: var(--color-background);
+  color: var(--color-black);
+}
+
+.contact {
+  display: flex;
+  max-width: 1200px;
+  width: 80%;
+  margin: 10vh auto;
+  background-color: var(--color-white);
+  border-radius: var(--radius);
+}
+
+.contact__img {
+  flex: 1;
+  position: relative;
+  background: url(./assets/images/road.jpg) center/cover no-repeat;
+  color: var(--color-white);
+}
+
+.contact__author {
+  position: absolute;
+  text-align: center;
+  width: 100%;
+  bottom: 20px;
+}
+
+.contact__author > a {
+  color: inherit;
+}
+
+.contact__content {
+  display: flex;
+  flex-direction: column;
+  margin: 2vh auto;
+  gap: 30px;
+  flex: 2;
+  padding: 30px;
+}
+
+.contact__form {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "title title"
+    "firstname lastname"
+    "email phonenumber"
+    "password confirmpassword"
+    "button none";
+}
+
+.contact__form-title {
+  grid-area: title;
+  font-size: 1.5rem;
+}
+
+.contact__form input {
+  padding: 10px;
+  border-radius: var(--radius);
+  outline: none;
+  border: 1px solid rgba(0, 0, 0, 0.148);
+}
+
+.contact__form input:focus {
+  border: 1px solid hsl(194, 85%, 59%);
+}
+
+.contact__form input[type="text"],
+.contact__form input[type="email"],
+.contact__form input[type="password"] {
+  font-family: inherit;
+}
+
+.contact__form-group {
+  display: flex;
+  flex-direction: column;
+  text-transform: uppercase;
+  gap: 10px;
+}
+
+.contact__form-group--firstname {
+  grid-area: firstname;
+}
+
+.contact__form-group--lastname {
+  grid-area: lastname;
+}
+
+.contact__form-group--email {
+  grid-area: email;
+}
+
+.contact__form-group--phone-number {
+  grid-area: phonenumber;
+}
+
+.contact__form-group--password {
+  grid-area: password;
+}
+
+.contact__form-group--confirm-password {
+  grid-area: confirmpassword;
+}
+
+.contact__form-button {
+  grid-area: button;
+  padding: 10px 20px;
+  border: none;
+  background-color: rgb(22, 115, 22);
+  max-width: 150px;
+  width: 50%;
+  border-radius: var(--radius);
+  color: var(--primary-color);
+  cursor: pointer;
+}
+
+.contact__form-button:hover {
+  background-color: rgba(22, 115, 22, 0.807);
+}
+
+.contact__log-in a {
+  color: rgb(22, 115, 22);
+}
