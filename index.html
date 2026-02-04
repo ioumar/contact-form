@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+    <title>Contact Form</title>
+  </head>
+  <body>
+    <main class="contact">
+      <header class="contact__img">
+        <p class="contact__author">
+          Image by
+          <a
+            href="https://pixabay.com/fr/users/ahmetyuksek-45995253/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=10072702"
+            >Ahmet Yüksek</a
+          >
+          from
+          <a
+            href="https://pixabay.com/fr//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=10072702"
+            target="_blank"
+            rel="noopener"
+            >Pixabay</a
+          >
+        </p>
+      </header>
+
+      <section class="contact__content">
+        <form class="contact__form" action="#" method="POST">
+          <h1 class="contact__form-title">Let's do this!</h1>
+
+          <div class="contact__form-group contact__form-group--firstname">
+            <label for="first-name">First name *</label>
+            <input type="text" id="first-name" name="first-name" required />
+          </div>
+
+          <div class="contact__form-group contact__form-group--lastname">
+            <label for="last-name">Last name *</label>
+            <input type="text" id="last-name" name="last-name" required />
+          </div>
+
+          <div class="contact__form-group contact__form-group--email">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+
+          <div class="contact__form-group contact__form-group--phone-number">
+            <label for="phone-number">Phone number *</label>
+            <input type="tel" id="phone-number" name="phone-number" required />
+          </div>
+
+          <div class="contact__form-group contact__form-group--password">
+            <label for="password">Password *</label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              minlength="8"
+              required
+            />
+          </div>
+
+          <div
+            class="contact__form-group contact__form-group--confirm-password"
+          >
+            <label for="confirm-password">Confirm password *</label>
+            <input
+              type="password"
+              id="confirm-password"
+              name="confirm-password"
+              minlength="8"
+              required
+            />
+          </div>
+
+          <button type="submit" class="contact__form-button">
+            Create account
+          </button>
+        </form>
+
+        <p class="contact__log-in">
+          Already have an account ? <a href="#">Log in</a>
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
